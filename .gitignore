@@ -1,0 +1,13 @@
+# Credenciais, dados locais e arquivos usados para validação.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+.aws/
+*.tfstate
+*.tfstate.*
+.terraform/
+*.pcap
+*.pcapng
+fontes-privadas/
