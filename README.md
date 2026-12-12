@@ -1,5 +1,7 @@
 # Laboratórios AWS | Guilherme Belizario
 
+**[Ver a galeria com 9 evidências reais dos laboratórios](evidencias/README.md)**
+
 Portfólio de laboratórios acadêmicos e de estudo em cloud, redes e infraestrutura. Reúne o que configurei, como validei e o que aprendi diagnosticando falhas. Os ambientes são de laboratório, não de produção.
 
 ## Projeto em destaque: aplicação resiliente em duas zonas
